@@ -1,0 +1,9 @@
+resources/
+
+target/
+
+*.class
+*.jar
+
+.vscode/
+.env
