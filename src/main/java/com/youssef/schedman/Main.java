@@ -12,7 +12,7 @@ public class Main {
     public static final String id = "14php-R_WjVcSaIePBr1Xugk0aq1bMiqA7LF5tPDVdps";
     public static final String range = "B4:O9";
 
-    public static void main () {
+    public static void main (String[] args) {
 
         ScheduledExecutorService scheduler = Executors.newScheduledThreadPool(1);
         ChangeDetecor detector = new ChangeDetecor();

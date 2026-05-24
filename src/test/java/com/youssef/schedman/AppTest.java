@@ -20,7 +20,7 @@ public class AppTest
 
     public static void main(String[] args) throws IOException, GeneralSecurityException
     {
-        Main.main();   
+        Main.main(null);   
     }
 
     public static void getValsTest () {

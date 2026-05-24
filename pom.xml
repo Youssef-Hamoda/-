@@ -84,7 +84,7 @@
           <configuration>
             <archive>
               <manifest>
-                <mainClass>com.youssef.scheduler.Main</mainClass>
+                <mainClass>com.youssef.schedman.Main</mainClass>
               </manifest>
             </archive>
           </configuration>
