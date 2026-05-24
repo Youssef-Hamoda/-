@@ -11,6 +11,5 @@ RUN mvn clean package -DskipTests
 # shave to smaller image to run jar
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-COPY --from=build /app/target/schedule-parser-1.0.jar app.jar
-COPY --from=build /app/resources ./resources
+COPY --from=build /app/target/sched-manager-1.0.jar app.jar
 ENTRYPOINT ["java", "-jar", "app.jar"]
